@@ -1,0 +1,49 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-classpath
+'C:/Users/ericm/.m2/repository/com/mysql/mysql-connector-j/8.0.33/mysql-connector-j-8.0.33.jar;C:/Users/ericm/.m2/repository/com/google/protobuf/protobuf-java/3.21.9/protobuf-java-3.21.9.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'C:/Users/ericm/Downloads/PratoNaTela/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/ericm/Downloads/PratoNaTela/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'pratonatela 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'pratonatela 1.0-SNAPSHOT API'
+com.mycompany.pratonatela
+C:\Users\ericm\.m2\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar = 1755462957538
+C:\Users\ericm\.m2\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar = 1755462956713
+C:\Users\ericm\Downloads\PratoNaTela\src\main\java = 1759518856466
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\allclasses-index.html = 1759627074730
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\allpackages-index.html = 1759627074735
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\element-list = 1759627074548
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\help-doc.html = 1759627074789
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\index-all.html = 1759627074778
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\index.html = 1759627074782
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\jquery-ui.overrides.css = 1759627074815
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\member-search-index.js = 1759627074747
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\module-search-index.js = 1759627074738
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\overview-tree.html = 1759627074699
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\package-search-index.js = 1759627074741
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\script.js = 1759627074795
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\search.js = 1759627074799
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\serialized-form.html = 1759627074609
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\stylesheet.css = 1759627074793
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\tag-search-index.js = 1759627074749
+C:\Users\ericm\Downloads\PratoNaTela\target\reports\apidocs\type-search-index.js = 1759627074744
